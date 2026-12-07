@@ -1,6 +1,6 @@
 # NAME: KRITHIKA V
 # REGISTER NO: 212225040194
-# DATE: 07-12-2026
+# DATE: 01-12-2026
 # Ex-2-GENERATION OF LEXICAL TOKENS LEX FLEX TOOL
 # AIM
 ## To write a lex program to implement lexical analyzer to recognize a few patterns.
