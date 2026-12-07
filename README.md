@@ -84,7 +84,8 @@ return 0;
 ```
 
 # OUTPUT
-<img width="1157" height="552" alt="image" src="https://github.com/user-attachments/assets/8626d934-4f4f-41d0-a693-e307f1139add" />
+<img width="1815" height="866" alt="image" src="https://github.com/user-attachments/assets/9c56509d-aca9-4bdf-857e-c3b80b04a1fa" />
+
 
 # RESULT
 ## The lexical analyzer is implemented using lex and the output is verified.
